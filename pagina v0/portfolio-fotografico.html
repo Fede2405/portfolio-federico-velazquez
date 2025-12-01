@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Fotográfico</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #000;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 { margin: 0; font-size: 1.6rem; }
+
+    header a {
+      color: #aaa;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    header a:hover { color: #fff; }
+
+    .hero {
+      height: 60vh;
+      background: url('https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1600') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      background: rgba(0,0,0,0.5);
+      padding: 20px 40px;
+      border-radius: 10px;
+    }
+
+    .galeria {
+      padding: 60px 30px;
+      max-width: 1200px;
+      margin: auto;
+      column-count: 3;
+      column-gap: 20px;
+    }
+
+    .galeria img {
+      width: 100%;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      transition: .3s;
+      break-inside: avoid;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.04);
+      filter: brightness(1.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #000;
+      margin-top: 40px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Portfolio Fotográfico</h1>
+  <nav>
+    <a href="pagina2.html">Inicio</a>
+    <a href="#galeria">Galería</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Capturando momentos únicos</h2>
+</section>
+
+<section id="galeria" class="galeria">
+  <img src="https://images.unsplash.com/photo-1519682577862-22b62b24e493?w=800" alt="foto 1">
+  <img src="https://images.unsplash.com/photo-1499084732479-de2c02d45fc4?w=800" alt="foto 2">
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="foto 3">
+  <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800" alt="foto 4">
+  <img src="https://images.unsplash.com/photo-1491972690050-ba117db4dc09?w=800" alt="foto 5">
+  <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?w=800" alt="foto 6">
+  <img src="https://images.unsplash.com/photo-1499084732479-de2c02d45fc4?w=800" alt="foto 7">
+  <img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?w=800" alt="foto 8">
+  <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800" alt="foto 9">
+</section>
+
+<!-- Sobre mí -->
+<section style="padding:60px 30px; max-width:900px; margin:auto; color:#ddd;">
+  <h2 style="text-align:center; margin-bottom:20px;">Sobre mí</h2>
+  <p style="font-size:1.1rem; line-height:1.6;">
+    Soy un fotógrafo apasionado por capturar momentos reales, emociones y escenas que cuentan historias.
+    Me especializo en fotografía de retratos, paisajes y sesiones creativas diseñadas para marcas y artistas.
+  </p>
+</section>
+
+<!-- Servicios -->
+<section style="padding:60px 30px; max-width:900px; margin:auto; color:#ddd;">
+  <h2 style="text-align:center; margin-bottom:20px;">Servicios</h2>
+  <ul style="font-size:1.1rem; line-height:1.6;">
+    <li>📸 Fotografía profesional para eventos</li>
+    <li>🎬 Sesiones creativas y editoriales</li>
+    <li>👤 Retratos personales y corporativos</li>
+    <li>🛍️ Fotografía de productos para ecommerce</li>
+    <li>🏞️ Paisajismo y fotografía artística</li>
+  </ul>
+</section>
+
+<footer>
+  © 2025 — Portfolio Fotográfico
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Creativo - Demo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f2f2f2;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      font-size: 1.6rem;
+      color: #444;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #444;
+      transition: .3s;
+    }
+    nav a:hover { color: #6a11cb; }
+
+    .hero {
+      height: 70vh;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+
+    .proyectos {
+      padding: 60px 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .proyectos h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    
+    a.card-link {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: .3s;
+    }
+    .card:hover { transform: translateY(-6px); }
+    .card img { width: 100%; display: block; }
+    .card .info {
+      padding: 20px;
+    }
+    .card .info h3 {
+      margin-top: 0;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Federico Velazquez</h1>
+  <nav>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#sobre">Sobre mí</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Mi portfolio personal</h2>
+  <p>Un portfolio pensado para mostrar trabajos visuales y páginas con estilo profesional. Ideal para clientes que buscan calidad y creatividad.</p>
+</section>
+
+<!-- SECCIÓN SOBRE MI -->
+<section id="sobre" style="padding:60px 40px; max-width:1000px; margin:auto;">
+  <h2 style="text-align:center; margin-bottom:20px;">Sobre mí</h2>
+  <p style="font-size:1.1rem; line-height:1.7; color:#444;">
+    Soy un desarrollador web enfocado en crear páginas modernas, fluidas y con un diseño profesional.
+    Me especializo en sitios para portfolios, negocios pequeños, landing pages y prototipos visuales.
+    Mi objetivo es que cada proyecto se vea limpio, claro y listo para presentar a un cliente real.
+  </p>
+</section>
+
+<!-- SECCIÓN CONTACTO -->
+<section id="contacto" style="padding:60px 40px; max-width:900px; margin:60px auto;">
+  <h2 style="text-align:center; margin-bottom:25px;">Contacto</h2>
+
+  <form action="https://formsubmit.co/velazquez.agustin.federico@gmail.com"
+        method="POST"
+        target="_self"
+        style="background:white; padding:30px; border-radius:12px; 
+               box-shadow:0 4px 12px rgba(0,0,0,0.1); max-width:500px; margin:auto;">
+
+    <!-- redirección -->
+    <input type="hidden" name="_next" value="gracias.html">
+
+    <!-- desactiva captcha -->
+    <input type="hidden" name="_captcha" value="false">
+
+    <label>Nombre</label>
+    <input type="text" name="nombre" placeholder="Tu nombre" required
+           style="width:100%; padding:12px; margin:8px 0 20px; border-radius:6px; border:1px solid #ccc;">
+
+    <label>Email</label>
+    <input type="email" name="email" placeholder="tu@email.com" required
+           style="width:100%; padding:12px; margin:8px 0 20px; border-radius:6px; border:1px solid #ccc;">
+
+    <label>Mensaje</label>
+    <textarea name="mensaje" placeholder="Escribí tu consulta..." rows="4" required
+              style="width:100%; padding:12px; margin:8px 0 20px; border-radius:6px; border:1px solid #ccc;"></textarea>
+
+    <button type="submit"
+            style="width:100%; padding:14px; background:linear-gradient(135deg,#6a11cb,#2575fc);
+            border:none; color:white; font-size:1rem; border-radius:6px; cursor:pointer;">
+      Enviar mensaje
+    </button>
+  </form>
+</section>
+<section class="proyectos" id="proyectos">
+  <h2> Redes sociales </h2>
+  <div class="grid">
+    <a href="https://instagram.com/velazquezzz_fefe24" target="_blank">
+  <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" 
+       alt="Instagram" width="40">
+</a>
+
+
+
+<a href="mailto:velazquez.agustin.federico@gmail.com">
+  <img src="https://cdn-icons-png.flaticon.com/512/281/281769.png" 
+       alt="Gmail" width="40">
+</a>
+
+   
+
+  </div>
+</section>
+<section class="proyectos" id="proyectos">
+  <h2>Proyectos Destacados</h2>
+  <div class="grid">
+
+    <!-- Proyecto 1 -->
+    <a class="card-link" href="landing-app.html">
+      <div class="card">
+        <img src="https://via.placeholder.com/500x300" alt="Proyecto 1" />
+        <div class="info">
+          <h3>Landing App Mobile</h3>
+          <p>Diseño moderno con tonos violetas y secciones limpias.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Proyecto 2 -->
+    <a class="card-link" href="portfolio-fotografico.html">
+      <div class="card">
+        <img src="https://via.placeholder.com/500x300" alt="Proyecto 2" />
+        <div class="info">
+          <h3>Portfolio Fotográfico</h3>
+          <p>Grid de fotos, galería y estilo minimalista.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Proyecto 3 -->
+    <a class="card-link" href="mini-ecommerce.html">
+      <div class="card">
+        <img src="https://via.placeholder.com/500x300" alt="Proyecto 3" />
+        <div class="info">
+          <h3>Mini Ecommerce</h3>
+          <p>Página moderna para productos digitales o físicos.</p>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  © 2025 — Portfolio Velazquez Federico.
+</footer>
+
+</body>
+</html>

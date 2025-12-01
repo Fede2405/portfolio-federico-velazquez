@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - Mini Ecommerce</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #f5f6f8;
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+
+    header {
+      background: white;
+      padding: 15px 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 { font-size: 1.4rem; }
+
+    header a {
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-top: 0;
+      text-align: center;
+    }
+
+    .productos {
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+    }
+
+    .producto {
+      display: flex;
+      justify-content: space-between;
+      background: #fafafa;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    label { font-weight: bold; }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0 15px 0;
+      border-radius: 6px;
+      border: 1px solid #bbb;
+      font-size: 1rem;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #27ae60;
+      color: white;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: .2s;
+    }
+    button:hover { background: #1e8c4d; }
+
+    .volver {
+      display: inline-block;
+      margin-bottom: 20px;
+      text-decoration: none;
+      color: #2575fc;
+      font-weight: bold;
+    }
+
+    .confirm {
+      text-align: center;
+      font-size: 1.2rem;
+      color: #27ae60;
+      margin-top: 20px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Checkout</h1>
+  <a href="mini-ecommerce.html">Volver al carrito</a>
+</header>
+
+<div class="container">
+
+  <h2>Finalizar compra</h2>
+
+  <div class="productos" id="listaCheckout"></div>
+
+  <h3>Datos de envío</h3>
+  <label>Nombre completo</label>
+  <input type="text" id="nombre" required>
+
+  <label>Dirección</label>
+  <input type="text" id="direccion" required>
+
+  <label>Ciudad</label>
+  <input type="text" id="ciudad" required>
+
+  <label>Método de pago</label>
+  <select id="pago">
+    <option>Tarjeta de crédito</option>
+    <option>Tarjeta de débito</option>
+    <option>Mercado Pago</option>
+    <option>Transferencia bancaria</option>
+  </select>
+
+  <button onclick="confirmarCompra()">Confirmar compra</button>
+
+  <div class="confirm" id="confirmacion">✔ ¡Tu compra fue realizada con éxito!</div>
+
+</div>
+
+<script>
+  const productos = JSON.parse(localStorage.getItem("carrito")) || [];
+  const lista = document.getElementById("listaCheckout");
+
+  if (productos.length === 0) {
+    lista.innerHTML = "<p style='color:red; font-weight:bold;'>No hay productos en tu carrito.</p>";
+  } else {
+    productos.forEach(p => {
+      lista.innerHTML += `
+        <div class="producto">
+          <span>${p.nombre} (x${p.cantidad})</span>
+          <strong>$${p.precio * p.cantidad}</strong>
+        </div>
+      `;
+    });
+  }
+
+  function confirmarCompra() {
+    if (productos.length === 0) {
+      alert("No podés finalizar, tu carrito está vacío.");
+      return;
+    }
+
+    document.getElementById("confirmacion").style.display = "block";
+    localStorage.removeItem("carrito");
+  }
+</script>
+
+</body>
+</html>

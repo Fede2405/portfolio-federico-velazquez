@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing App Mobile</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f5f5f5;
+    }
+
+    /* HERO */
+    .hero {
+      height: 90vh;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 450px;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      margin: 0 0 10px;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 1.1rem;
+      border-radius: 8px;
+      background: white;
+      color: #6a11cb;
+      font-weight: bold;
+      text-decoration: none;
+      transition: .3s;
+    }
+    .btn:hover {
+      background: #ddd;
+    }
+
+    /* MOCKUP */
+    .mockup-container {
+      width: 300px;
+      padding: 20px;
+      border-radius: 40px;
+      background: black;
+      border: solid 8px #111;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .mockup-container img {
+      width: 100%;
+      border-radius: 30px;
+      display: block;
+    }
+
+    /* FEATURES */
+    .features {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .features h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .feature-item {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .feature-item h3 {
+      margin-top: 0;
+    }
+
+    .back {
+      display: block;
+      text-align: center;
+      margin-top: 40px;
+      text-decoration: none;
+      color: #444;
+      font-weight: bold;
+    }
+
+    .back:hover {
+      color: #6a11cb;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Tu App, Modernizada</h1>
+      <p>Una landing visual impactante para mostrar tu aplicación móvil con estilo profesional.</p>
+      <a href="instalacion-completa.html" class="btn">Descargar App</a>
+    </div>
+
+    <!-- MOCKUP del CELULAR -->
+    <div class="mockup-container">
+      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=60" 
+           alt="Mockup App">
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <h2>Características principales</h2>
+
+    <div class="grid">
+      <div class="feature-item">
+        <h3>⚡ Rendimiento óptimo</h3>
+        <p>Código rápido, eficiente y pensado para la mejor experiencia de usuario.</p>
+      </div>
+
+      <div class="feature-item">
+        <h3>🎨 Diseño atractivo</h3>
+        <p>Colores vibrantes, secciones limpias y estética profesional.</p>
+      </div>
+
+      <div class="feature-item">
+        <h3>📱 100% Responsive</h3>
+        <p>Compatible con celulares, tablets y computadoras.</p>
+      </div>
+    </div>
+
+    <a href="pagina2.html" class="back">← Volver al portfolio</a>
+  </section>
+
+</body>
+</html>
